@@ -1,0 +1,31 @@
+{
+  "name": "oops-catcher",
+  "version": "0.0.1",
+  "description": "A lightweight feedback collector that captures console logs, user agent info, and user reports in one click.",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "bun run --filter oops-catcher-* dev",
+    "build": "bun run --filter oops-catcher-* build",
+    "test": "bun test"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.0"
+  },
+  "keywords": [
+    "error-tracking",
+    "console-logs",
+    "bug-report",
+    "user-feedback",
+    "monitoring",
+    "headless",
+    "typescript"
+  ],
+  "author": "Oleksandr Dorduk",
+  "license": "MIT"
+}

@@ -1,0 +1,19 @@
+# Exclude examples from npm package
+examples/
+
+# Development files
+*.md
+!README.md
+!packages/*/README.md
+
+# Git files
+.git/
+.gitignore
+.gitattributes
+
+# Config files
+.vscode/
+.idea/
+
+# Build artifacts
+.turbo/

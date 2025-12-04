@@ -1,0 +1,26 @@
+# Development files
+src/
+*.ts
+!*.d.ts
+tsconfig.json
+vite.config.ts
+
+# Tests - exclude from dist too
+**/__tests__/
+**/*.test.ts
+**/*.spec.ts
+**/*.test.d.ts
+**/*.test.d.ts.map
+**/*.test.js
+**/*.test.js.map
+
+# Documentation
+*.md
+!README.md
+
+# Build files
+.turbo
+node_modules
+
+# Source maps (optional - comment out if you want to include them)
+# **/*.map

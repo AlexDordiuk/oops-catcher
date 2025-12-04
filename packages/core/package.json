@@ -1,0 +1,46 @@
+{
+  "name": "oops-catcher",
+  "version": "0.0.1",
+  "description": "A lightweight feedback collector that captures console logs, user agent info, and user reports in one click.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": [
+    "dist/**/*.js",
+    "dist/**/*.mjs",
+    "dist/**/*.d.ts",
+    "dist/**/*.map",
+    "!dist/**/__tests__/**",
+    "!dist/**/*.test.*",
+    "README.md"
+  ],
+  "scripts": {
+    "dev": "vite build --watch",
+    "build": "vite build && tsc --emitDeclarationOnly",
+    "test": "bun test"
+  },
+  "keywords": [
+    "error-tracking",
+    "console-logs",
+    "bug-report",
+    "user-feedback",
+    "monitoring",
+    "system-info",
+    "headless",
+    "typescript"
+  ],
+  "author": "Oleksandr Dorduk",
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.7.2",
+    "vite": "^6.0.0"
+  }
+}
